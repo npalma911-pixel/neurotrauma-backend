@@ -7,7 +7,7 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
-app.post('/create-checkout-session', async (req, res) => {
+app.post('https://neurotrauma-backend.onrender.com/create-checkout-session', async (req, res) => {
   const { servicio } = req.body;
   let priceId;
 
